@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ink text-slate-100 antialiased;
+  background-image:
+    radial-gradient(60% 50% at 50% -10%, rgba(99, 102, 241, 0.22), transparent 60%),
+    radial-gradient(40% 40% at 100% 0%, rgba(129, 140, 248, 0.12), transparent 55%);
+  background-attachment: fixed;
+}
+
+/* Rendu du contenu markdown-like des résultats */
+.prose-diag h1 {
+  @apply text-2xl sm:text-3xl font-bold text-white mb-4 leading-tight;
+}
+.prose-diag h3 {
+  @apply text-lg font-semibold text-white mt-8 mb-3;
+}
+.prose-diag p {
+  @apply text-slate-300 leading-relaxed mb-4;
+}
+.prose-diag strong {
+  @apply text-white font-semibold;
+}
+.prose-diag ul {
+  @apply space-y-2 mb-4;
+}
+.prose-diag li {
+  @apply text-slate-300 leading-relaxed;
+}
+
+.pretty-scroll::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+.pretty-scroll::-webkit-scrollbar-thumb {
+  @apply bg-slate-700 rounded-full;
+}
